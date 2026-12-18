@@ -1,5 +1,11 @@
 # talos-hotline-miami
 
+> **Moved and archived.** This wrapper now lives in the
+> [talos-ports](https://github.com/eldandelion/talos-ports) monorepo as
+> [`ports/hotline-miami`](https://github.com/eldandelion/talos-ports/tree/main/ports/hotline-miami),
+> which shares the build tooling and CI across all Talos game ports. Please open issues and
+> pull requests there. The content below is kept for historical reference.
+
 Game-specific [Talos](https://github.com/eldandelion/talos) wrapper for running the 32-bit Android (`armeabi-v7a`) port of **Hotline Miami** (`com.devolver.hlm1`, v1.61) natively on ARM Linux handhelds such as the **Anbernic RG351P (ArkOS / KMSDRM + Mali-G31 GBM)**.
 
 > **No copyrighted game assets are included in this repository.** You must supply your own legal APK.
